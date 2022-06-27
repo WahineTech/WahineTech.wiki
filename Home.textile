@@ -1,0 +1,15 @@
+<h1>Welcome to the WahineTech wiki!</h1>
+
+<h3>Home
+<p>Manoa Fitness Finder is a web-based application that provides UH students to connect with one another in helping build better fitness journey. Doing physical exercises with a partner can make fitness journey much more supporting and exciting than doing it alone. With Manoa Fitness Finder, students can find individuals with similar interests, varying from weight lifting, hiking, swimming, etc.</p>
+
+<h3>Contact us
+<p>*Manoa Fitness creators:*
+Christine Uehara - cyuehara@hawaii.edu
+Gaila Galano - gailag@hawaii.edu
+Lana Kawauchi - lanakawa@hawaii.edu
+</p>
+
+<h3>User Guide
+<p>test</p>
+
