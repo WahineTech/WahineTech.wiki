@@ -43,8 +43,6 @@ meteor npm run start
 > meteor-application-template-react@ start C:\Users\gaila\github\gailag\WOD\manoafitnessfinder\app
 > meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
 
-[[[[[ C:\Users\gaila\github\gailag\WOD\manoafitnessfinder\app ]]]]]
-
 W20220627-17:32:14.640(-4)? (STDERR)
 W20220627-17:32:14.641(-4)? (STDERR)   meteor npm install --save bcrypt
 W20220627-17:32:14.641(-4)? (STDERR)
@@ -53,7 +51,6 @@ W20220627-17:32:14.642(-4)? (STDERR) in the root directory of your application.
 
 => App running at: http://localhost:3000/
    Type Control-C twice to stop.
-
 ```
 
 
