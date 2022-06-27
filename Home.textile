@@ -11,5 +11,20 @@ Lana Kawauchi - lanakawa@hawaii.edu
 </p>
 
 <h3>User Guide
-<p>test</p>
+<p>
+1. To create a Manoa Fitness Finder account, click the profile icon on the upper right side. 
+!https://github.com/WahineTech/WahineTech/blob/main/images/mff_homepg.png!
+
+2. Fill in the required information to successfully create a profile.
+!https://github.com/WahineTech/WahineTech/blob/main/images/mff_signup.png!
+
+3. After successfully creating a profile, you will be redirected to the home page. Click "Edit Profile" to begin building your public profile.
+!https://github.com/WahineTech/WahineTech/blob/main/images/mff_landing.png!
+
+4. Under Edit Profile, fill in the required information. The more information is put, the better! Help other MFF users get to know you!
+!https://github.com/WahineTech/WahineTech/blob/main/images/mff_editprofile.png!
+
+5. Browse through the "Add Friends" tab to discover potential MFF users with similar interest as you! 
+!https://github.com/WahineTech/WahineTech/blob/main/images/mff_addfriends.png!
+
 
