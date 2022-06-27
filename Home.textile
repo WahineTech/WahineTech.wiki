@@ -26,5 +26,3 @@ Lana Kawauchi - lanakawa@hawaii.edu
 
 5. Browse through the "Add Friends" tab to discover potential MFF users with similar interest as you! 
 !https://github.com/WahineTech/WahineTech/blob/main/images/mff_addfriends.png!
-
-
